@@ -1,0 +1,2 @@
+# Exclude large All-in-One WP Migration backup archives (exceeds GitHub 100 MB limit)
+wp-content/ai1wm-backups/*.wpress

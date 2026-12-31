@@ -1,0 +1,4 @@
+[02-Nov-2026 08:06:58 America/Boise] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home2/oakwoodh/public_html/wp-content/themes/twentytwentyfour/functions.php:147
+Stack trace:
+#0 {main}
+  thrown in /home2/oakwoodh/public_html/wp-content/themes/twentytwentyfour/functions.php on line 147
